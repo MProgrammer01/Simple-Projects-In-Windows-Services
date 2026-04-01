@@ -1,0 +1,7 @@
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Debug\FileServiceWatcherProject.exe.config
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Debug\FileServiceWatcherProject.exe
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Debug\FileServiceWatcherProject.pdb
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\obj\Debug\FileServiceWatcherProject.csproj.AssemblyReference.cache
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\obj\Debug\FileServiceWatcherProject.csproj.CoreCompileInputs.cache
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\obj\Debug\FileServiceWatcherProject.exe
+D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\obj\Debug\FileServiceWatcherProject.pdb

@@ -1,0 +1,7 @@
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\bin\Release\MyFullServiceStateImplementation.exe.config
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\bin\Release\MyFullServiceStateImplementation.exe
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\bin\Release\MyFullServiceStateImplementation.pdb
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\obj\Release\MyFullServiceStateImplementation.csproj.AssemblyReference.cache
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\obj\Release\MyFullServiceStateImplementation.csproj.CoreCompileInputs.cache
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\obj\Release\MyFullServiceStateImplementation.exe
+D:\learn_c++\learn_c++\Windows Services\MyFullServiceStateImplementation - With Debug Mode In Console\MyFullServiceStateImplementation - With Debug Mode In Console\obj\Release\MyFullServiceStateImplementation.pdb

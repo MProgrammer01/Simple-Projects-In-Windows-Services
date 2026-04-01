@@ -1,0 +1,8 @@
+[2025-05-06 21:25:48] Service Started.
+[2025-05-06 21:25:48] File monitoring started on folder: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder
+[2025-05-06 21:26:10] File detected: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 21:26:10] Error processing file: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf. Exception: The process cannot access the file because it is being used by another process.
+[2025-05-06 21:26:10] File detected: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Understanding Service Priorities in Windows Services.pdf
+[2025-05-06 21:26:10] Error processing file: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Understanding Service Priorities in Windows Services.pdf. Exception: The process cannot access the file because it is being used by another process.
+[2025-05-06 21:26:10] File detected: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Understanding Service States and Lifecycle Events.pdf
+[2025-05-06 21:26:10] Error processing file: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Understanding Service States and Lifecycle Events.pdf. Exception: The process cannot access the file because it is being used by another process.

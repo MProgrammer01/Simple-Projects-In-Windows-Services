@@ -1,0 +1,13 @@
+﻿Installing assembly 'D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.exe
+   logfile = D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.InstallLog
+Installing service ServiceWatcherFolder...
+Service ServiceWatcherFolder has been successfully installed.
+Creating EventLog source ServiceWatcherFolder in log Application...
+Committing assembly 'D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.exe
+   logfile = D:\learn_c++\learn_c++\Windows Services\FileServiceWatcherProject\bin\Release\FileServiceWatcherProject.InstallLog

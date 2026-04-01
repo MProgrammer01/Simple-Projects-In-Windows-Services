@@ -1,0 +1,141 @@
+[2025-05-06 14:01:07] Service Started
+[2025-05-06 14:15:04] Service Started
+[2025-05-06 14:19:09] Service Started
+[2025-05-06 14:21:34] Service Started
+[2025-05-06 14:21:34] Files Not Found
+[2025-05-06 14:21:46] Service Stopped
+[2025-05-06 14:22:39] Service Started
+[2025-05-06 14:22:39] Files Not Found
+[2025-05-06 14:22:42] Service Stopped
+[2025-05-06 14:25:48] Service Started
+[2025-05-06 14:25:49] No Files Found In Folder
+[2025-05-06 14:28:02] Service Stopped
+[2025-05-06 14:29:15] Service Started
+[2025-05-06 14:29:15] No Files Found In Folder
+[2025-05-06 14:29:29] Service Started
+[2025-05-06 14:29:29] No Files Found In Folder
+[2025-05-06 14:29:51] Service Started
+[2025-05-06 14:29:51] No Files Found In Folder
+[2025-05-06 14:32:05] Service Started
+[2025-05-06 14:32:05] No Files Found In Folder
+[2025-05-06 14:32:36] Service Started
+[2025-05-06 14:32:36] No Files Found In Folder
+[2025-05-06 14:36:52] Service Started
+[2025-05-06 14:36:52] No Files Found In Folder
+[2025-05-06 14:48:46] Service Started
+[2025-05-06 14:48:46] No Files Found In Folder
+[2025-05-06 14:50:41] Service Started
+[2025-05-06 14:50:41] No Files Found In Folder
+[2025-05-06 14:51:37] Service Started
+[2025-05-06 14:51:37] No Files Found In Folder
+[2025-05-06 14:53:18] Service Started
+[2025-05-06 14:53:18] No Files Found In Folder
+[2025-05-06 14:53:48] Service Started
+[2025-05-06 14:53:48] No Files Found In Folder
+[2025-05-06 14:57:28] Service Started
+[2025-05-06 14:57:28] No Files Found In Folder
+[2025-05-06 14:57:58] Service Started
+[2025-05-06 14:57:58] No Files Found In Folder
+[2025-05-06 14:59:34] Service Started
+[2025-05-06 14:59:34] No Files Found In Folder
+[2025-05-06 15:00:24] Service Started
+[2025-05-06 15:00:24] No Files Found In Folder
+[2025-05-06 15:05:46] Service Started
+[2025-05-06 15:05:46] No Files Found In Folder
+[2025-05-06 15:08:53] Service Started
+[2025-05-06 15:08:53] No Files Found In Folder
+[2025-05-06 15:10:32] Service Started
+[2025-05-06 15:14:14] Service Started
+[2025-05-06 15:14:14] No Files Found In Folder
+[2025-05-06 15:15:22] Service Started
+[2025-05-06 15:15:24] No Files Found In Folder
+[2025-05-06 15:16:32] Service Started
+[2025-05-06 15:16:32] No Files Found In Folder
+[2025-05-06 15:27:23] Service Started
+[2025-05-06 15:27:23] Files copied successfully From Folder.
+[2025-05-06 15:29:09] Service Started
+[2025-05-06 15:29:09] Files copied successfully From Folder.
+[2025-05-06 15:42:24] Service Started
+[2025-05-06 15:42:24] Files copied successfully From Folder.
+[2025-05-06 15:48:23] Service Started
+[2025-05-06 15:48:23] No Files Found In Folder
+[2025-05-06 15:48:47] Service Started
+[2025-05-06 15:48:47] Files copied successfully From Folder.
+[2025-05-06 15:49:27] Service Started
+[2025-05-06 15:49:27] Files copied successfully From Folder.
+[2025-05-06 15:49:52] Service Started
+[2025-05-06 15:49:52] Files copied successfully From Folder.
+[2025-05-06 15:51:51] Service Started
+[2025-05-06 15:51:51] Files copied successfully From Folder.
+[2025-05-06 16:02:01] Service Started
+[2025-05-06 16:02:01] Files copied successfully From Folder.
+[2025-05-06 16:03:08] Service Started
+[2025-05-06 16:03:08] Files copied successfully From Folder.
+[2025-05-06 16:24:22] Service Started
+[2025-05-06 16:24:24] No Files Found In Folder
+[2025-05-06 16:25:58] Service Stopped
+[2025-05-06 16:25:59] Service Started
+[2025-05-06 16:25:59] Files copied successfully From Folder.
+[2025-05-06 16:35:38] Service Shutdown due to system shutdown
+[2025-05-06 17:00:15] Service Started
+[2025-05-06 17:01:28] Service Started
+[2025-05-06 17:01:28] No Files Found In Folder
+[2025-05-06 17:01:50] File Created: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 17:01:50] File Changed: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 17:01:50] File Changed: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 17:01:50] File Changed: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 17:01:50] File Changed: D:\\learn_c++\\learn_c++\\Windows Services\\FileServiceWatcherProject\\OldFolder\Common Real-World Windows Services.pdf
+[2025-05-06 17:03:33] Service Started
+[2025-05-06 17:03:54] No Files Found In Folder
+[2025-05-06 17:03:54] Files copied successfully From Folder.
+[2025-05-06 17:03:54] No Files Found In Folder
+[2025-05-06 17:03:54] No Files Found In Folder
+[2025-05-06 17:09:51] Service Started
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] Files copied successfully From Folder.
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:10:06] No Files Found In Folder
+[2025-05-06 17:35:46] Service Started
+[2025-05-06 17:36:00] No Files Found In Folder
+[2025-05-06 17:36:01] No Files Found In Folder
+[2025-05-06 17:36:01] No Files Found In Folder
+[2025-05-06 17:38:21] Service Started
+[2025-05-06 17:39:26] Service Started
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] Files copied successfully From Folder.
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:40:16] No Files Found In Folder
+[2025-05-06 17:41:39] Service Started
+[2025-05-06 17:41:55] Files copied successfully From Folder.
+[2025-05-06 17:41:55] Files copied successfully From Folder.
+[2025-05-06 20:30:38] Service Started
+[2025-05-06 20:30:38] Files copied successfully From Folder.
+[2025-05-06 20:34:13] Service Started
+[2025-05-06 20:34:13] Files copied successfully From Folder.
+[2025-05-06 20:35:57] Service Started
+[2025-05-06 21:02:15] Service Started
+[2025-05-06 21:07:00] Service Started
+[2025-05-06 21:16:52] Service Started
+[2025-05-06 21:29:07] Service Started
+[2025-05-06 21:34:59] Service Started
+[2025-05-06 21:37:50] Service Started
+[2025-05-06 21:54:20] Service Started
+[2025-05-06 22:04:47] Service Started
+[2025-05-06 22:06:19] Service Started
+[2025-05-06 22:06:49] Service Started
+[2025-05-06 22:10:42] Service Started
+[2025-05-06 22:11:57] Service Started
+[2025-05-06 22:13:15] Service Started
+[2025-05-06 22:13:45] Service Started
